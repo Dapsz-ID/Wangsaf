@@ -1,6 +1,10 @@
 //
 //Sedikit Informasi:
-//tambahin global.eggsampwine = 'id-egg' dan global.egglinux = 'id-egg' di file config.js atau setting.js di bot kalian, atau tempat buat setting bot
+//tambahin global.location = 'id-location' global.domain = 'domain-panel' global.apikey = 'apikey-adp' global.capikey = 'apikey-akunpanel' global.eggsampwine = 'id-egg' dan global.egglinux = 'id-egg' di file config.js atau setting.js di bot kalian, atau tempat buat setting bot
+//Dapszz.sendMessage - Dapszz sesuain sama sc kalian aja
+//Dan juga settings id nests nya, cari aja /api/application/nests/5/eggs/ yang 5 ganti sesuai sama tempat id egg, id nests sama id egg beda ya ajg
+// Created By: DapszNotDev
+//___________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
 case "cpanelsampwine": {
     if (!isCreator && !isPremium) return m.reply(`Khusus Owner Dan Reseller`)
     let t = text.split(',');
